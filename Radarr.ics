@@ -1,20 +1,20 @@
 BEGIN:VCALENDAR
 NAME:Radarr Movies Calendar
-PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
+PRODID:-//radarr.video//Radarr//EN
 VERSION:2.0
 X-WR-CALNAME:Radarr Movies Calendar
 BEGIN:VEVENT
 CATEGORIES:Legendary Pictures
-DESCRIPTION:Nearly two decades after he seized control of the Imperium\, P
- aul Atreides is now a ruthless Emperor\, and must face the consequences o
- f his reign as old allies return\, terrifying new threats emerge\, and be
- trayal lurks in every shadow. Haunted by visions of Imperial collapse and
-  the reappearance of his long-lost love\, Paul is drawn into a sweeping c
- onspiracy\, with Chani at the heart of its unfolding mystery. As enemies 
- close in\, Paul must confront the true cost of power and the fate of thos
- e he loves the most.
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261123T011249Z
+DESCRIPTION:Nearly two decades after he seized control of the Imperium\, Pa
+ ul Atreides is now a ruthless Emperor\, and must face the consequences of 
+ his reign as old allies return\, terrifying new threats emerge\, and betra
+ yal lurks in every shadow. Haunted by visions of Imperial collapse and the
+  reappearance of his long-lost love\, Paul is drawn into a sweeping conspi
+ racy\, with Chani at the heart of its unfolding mystery. As enemies close 
+ in\, Paul must confront the true cost of power and the fate of those he lo
+ ves the most.
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -22,13 +22,24 @@ SUMMARY:Dune: Part Three (Theatrical Release)
 UID:Radarr_movie_465_cinemas
 END:VEVENT
 BEGIN:VEVENT
+CATEGORIES:Working Title
+DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.
+DTEND;VALUE=DATE:20261224
+DTSTAMP:20261130T011209Z
+DTSTART;VALUE=DATE:20261224
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Werwulf (Theatrical Release)
+UID:Radarr_movie_1609_cinemas
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:Columbia Pictures
-DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help 
- of Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous j
- ourney that ends up blowing the whistle on the social network's most guar
- ded secrets.
-DTEND;VALUE=DATE:20261008
-DTSTAMP:20261123T011249Z
+DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
+ f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
+ rney that ends up blowing the whistle on the social network's most guarded
+  secrets.
+DTEND;VALUE=DATE:20261007
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261007
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -37,12 +48,12 @@ UID:Radarr_movie_1718_cinemas
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Columbia Pictures
-DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help 
- of Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous j
- ourney that ends up blowing the whistle on the social network's most guar
- ded secrets.
-DTEND;VALUE=DATE:20261125
-DTSTAMP:20261123T011249Z
+DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
+ f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
+ rney that ends up blowing the whistle on the social network's most guarded
+  secrets.
+DTEND;VALUE=DATE:20261124
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261124
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -50,13 +61,27 @@ SUMMARY:The Social Reckoning (Digital Release)
 UID:Radarr_movie_1718_digital
 END:VEVENT
 BEGIN:VEVENT
+CATEGORIES:Columbia Pictures
+DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
+ f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
+ rney that ends up blowing the whistle on the social network's most guarded
+  secrets.
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261130T011209Z
+DTSTART;VALUE=DATE:20270121
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Social Reckoning (Physical Release)
+UID:Radarr_movie_1718_physical
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:Blow Out Productions
-DESCRIPTION:Thirty-four days before she's sent to prison\, notorious Silic
- on Valley founder Elizabeth Holmes invites a skeptical film crew to docum
- ent her every move. What begins as an intimate portrait of an enigmatic f
- elon becomes a mind-bending three-year journey into the abyss.
-DTEND;VALUE=DATE:20261017
-DTSTAMP:20261123T011249Z
+DESCRIPTION:Thirty-four days before she's sent to prison\, notorious Silico
+ n Valley founder Elizabeth Holmes invites a skeptical film crew to documen
+ t her every move. What begins as an intimate portrait of an enigmatic felo
+ n becomes a mind-bending three-year journey into the abyss.
+DTEND;VALUE=DATE:20261016
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261016
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -65,12 +90,12 @@ UID:Radarr_movie_1722_cinemas
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Blow Out Productions
-DESCRIPTION:Thirty-four days before she's sent to prison\, notorious Silic
- on Valley founder Elizabeth Holmes invites a skeptical film crew to docum
- ent her every move. What begins as an intimate portrait of an enigmatic f
- elon becomes a mind-bending three-year journey into the abyss.
-DTEND;VALUE=DATE:20261125
-DTSTAMP:20261123T011249Z
+DESCRIPTION:Thirty-four days before she's sent to prison\, notorious Silico
+ n Valley founder Elizabeth Holmes invites a skeptical film crew to documen
+ t her every move. What begins as an intimate portrait of an enigmatic felo
+ n becomes a mind-bending three-year journey into the abyss.
+DTEND;VALUE=DATE:20261124
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261124
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -79,15 +104,15 @@ UID:Radarr_movie_1722_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mobra Films
-DESCRIPTION:Following the deaths of Mihai's parents\, Mihai and Lisbet Ghe
- orghiu leave their life behind in Romania and move with their children to
-  a remote village in Norway\, hoping to rebuild their lives near Lisbet's
-  family. There\, they grow close to their neighbors\, the Halbergs\, whos
- e warmth gives them hope for a fresh start. But the fragile peace begins 
- to unravel when the Gheorghiu family’s young daughter\, Elia\, arrives at
-  school covered in bruises.
-DTEND;VALUE=DATE:20260820
-DTSTAMP:20261123T011249Z
+DESCRIPTION:Following the deaths of Mihai's parents\, Mihai and Lisbet Gheo
+ rghiu leave their life behind in Romania and move with their children to a
+  remote village in Norway\, hoping to rebuild their lives near Lisbet's fa
+ mily. There\, they grow close to their neighbors\, the Halbergs\, whose wa
+ rmth gives them hope for a fresh start. But the fragile peace begins to un
+ ravel when the Gheorghiu family’s young daughter\, Elia\, arrives at sch
+ ool covered in bruises.
+DTEND;VALUE=DATE:20260819
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20260819
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -96,15 +121,15 @@ UID:Radarr_movie_1733_cinemas
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mobra Films
-DESCRIPTION:Following the deaths of Mihai's parents\, Mihai and Lisbet Ghe
- orghiu leave their life behind in Romania and move with their children to
-  a remote village in Norway\, hoping to rebuild their lives near Lisbet's
-  family. There\, they grow close to their neighbors\, the Halbergs\, whos
- e warmth gives them hope for a fresh start. But the fragile peace begins 
- to unravel when the Gheorghiu family’s young daughter\, Elia\, arrives at
-  school covered in bruises.
-DTEND;VALUE=DATE:20261125
-DTSTAMP:20261123T011249Z
+DESCRIPTION:Following the deaths of Mihai's parents\, Mihai and Lisbet Gheo
+ rghiu leave their life behind in Romania and move with their children to a
+  remote village in Norway\, hoping to rebuild their lives near Lisbet's fa
+ mily. There\, they grow close to their neighbors\, the Halbergs\, whose wa
+ rmth gives them hope for a fresh start. But the fragile peace begins to un
+ ravel when the Gheorghiu family’s young daughter\, Elia\, arrives at sch
+ ool covered in bruises.
+DTEND;VALUE=DATE:20261124
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261124
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -113,14 +138,14 @@ UID:Radarr_movie_1733_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Forged Films
-DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
- ef Bum-seok and officer Sung-ae are called to investigate a mysterious cr
- eature wreaking havoc on the community. But all is not as it seems\, and 
- perceptions can be misleading. What begins as ignorance plants the seed o
- f disaster\, escalating through human conflict into a tragedy of cosmic p
- roportions.
-DTEND;VALUE=DATE:20260716
-DTSTAMP:20261123T011249Z
+DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
+ f Bum-seok and officer Sung-ae are called to investigate a mysterious crea
+ ture wreaking havoc on the community. But all is not as it seems\, and per
+ ceptions can be misleading. What begins as ignorance plants the seed of di
+ saster\, escalating through human conflict into a tragedy of cosmic propor
+ tions.
+DTEND;VALUE=DATE:20260715
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20260715
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -129,14 +154,14 @@ UID:Radarr_movie_1772_cinemas
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Forged Films
-DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
- ef Bum-seok and officer Sung-ae are called to investigate a mysterious cr
- eature wreaking havoc on the community. But all is not as it seems\, and 
- perceptions can be misleading. What begins as ignorance plants the seed o
- f disaster\, escalating through human conflict into a tragedy of cosmic p
- roportions.
-DTEND;VALUE=DATE:20261014
-DTSTAMP:20261123T011249Z
+DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
+ f Bum-seok and officer Sung-ae are called to investigate a mysterious crea
+ ture wreaking havoc on the community. But all is not as it seems\, and per
+ ceptions can be misleading. What begins as ignorance plants the seed of di
+ saster\, escalating through human conflict into a tragedy of cosmic propor
+ tions.
+DTEND;VALUE=DATE:20261013
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -145,14 +170,14 @@ UID:Radarr_movie_1772_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Forged Films
-DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
- ef Bum-seok and officer Sung-ae are called to investigate a mysterious cr
- eature wreaking havoc on the community. But all is not as it seems\, and 
- perceptions can be misleading. What begins as ignorance plants the seed o
- f disaster\, escalating through human conflict into a tragedy of cosmic p
- roportions.
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261123T011249Z
+DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
+ f Bum-seok and officer Sung-ae are called to investigate a mysterious crea
+ ture wreaking havoc on the community. But all is not as it seems\, and per
+ ceptions can be misleading. What begins as ignorance plants the seed of di
+ saster\, escalating through human conflict into a tragedy of cosmic propor
+ tions.
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261130T011209Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:0
 STATUS:CONFIRMED
