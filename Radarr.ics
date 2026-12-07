@@ -14,7 +14,7 @@ DESCRIPTION:Nearly two decades after he seized control of the Imperium\, Pa
  in\, Paul must confront the true cost of power and the fate of those he lo
  ves the most.
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261130T011209Z
+DTSTAMP:20261207T011140Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 CATEGORIES:Working Title
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261130T011209Z
+DTSTAMP:20261207T011140Z
 DTSTART;VALUE=DATE:20261224
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -33,108 +33,30 @@ SUMMARY:Werwulf (Theatrical Release)
 UID:Radarr_movie_1609_cinemas
 END:VEVENT
 BEGIN:VEVENT
-CATEGORIES:Columbia Pictures
-DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
- f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
- rney that ends up blowing the whistle on the social network's most guarded
-  secrets.
-DTEND;VALUE=DATE:20261007
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261007
+CATEGORIES:Warner Bros. Pictures
+DESCRIPTION:The most powerful man in the world embarks on a frantic mission
+  to prove he is humanity's savior before the disaster he's unleashed destr
+ oys everything.
+DTEND;VALUE=DATE:20260930
+DTSTAMP:20261207T011140Z
+DTSTART;VALUE=DATE:20260930
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:The Social Reckoning (Theatrical Release)
-UID:Radarr_movie_1718_cinemas
+SUMMARY:Digger (Theatrical Release)
+UID:Radarr_movie_1717_cinemas
 END:VEVENT
 BEGIN:VEVENT
-CATEGORIES:Columbia Pictures
-DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
- f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
- rney that ends up blowing the whistle on the social network's most guarded
-  secrets.
-DTEND;VALUE=DATE:20261124
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261124
+CATEGORIES:Warner Bros. Pictures
+DESCRIPTION:The most powerful man in the world embarks on a frantic mission
+  to prove he is humanity's savior before the disaster he's unleashed destr
+ oys everything.
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261207T011140Z
+DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:The Social Reckoning (Digital Release)
-UID:Radarr_movie_1718_digital
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Columbia Pictures
-DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
- f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
- rney that ends up blowing the whistle on the social network's most guarded
-  secrets.
-DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20270121
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:The Social Reckoning (Physical Release)
-UID:Radarr_movie_1718_physical
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Blow Out Productions
-DESCRIPTION:Thirty-four days before she's sent to prison\, notorious Silico
- n Valley founder Elizabeth Holmes invites a skeptical film crew to documen
- t her every move. What begins as an intimate portrait of an enigmatic felo
- n becomes a mind-bending three-year journey into the abyss.
-DTEND;VALUE=DATE:20261016
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261016
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:You Can See Everything (Theatrical Release)
-UID:Radarr_movie_1722_cinemas
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Blow Out Productions
-DESCRIPTION:Thirty-four days before she's sent to prison\, notorious Silico
- n Valley founder Elizabeth Holmes invites a skeptical film crew to documen
- t her every move. What begins as an intimate portrait of an enigmatic felo
- n becomes a mind-bending three-year journey into the abyss.
-DTEND;VALUE=DATE:20261124
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261124
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:You Can See Everything (Digital Release)
-UID:Radarr_movie_1722_digital
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Mobra Films
-DESCRIPTION:Following the deaths of Mihai's parents\, Mihai and Lisbet Gheo
- rghiu leave their life behind in Romania and move with their children to a
-  remote village in Norway\, hoping to rebuild their lives near Lisbet's fa
- mily. There\, they grow close to their neighbors\, the Halbergs\, whose wa
- rmth gives them hope for a fresh start. But the fragile peace begins to un
- ravel when the Gheorghiu family’s young daughter\, Elia\, arrives at sch
- ool covered in bruises.
-DTEND;VALUE=DATE:20260819
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20260819
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Fjord (Theatrical Release)
-UID:Radarr_movie_1733_cinemas
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Mobra Films
-DESCRIPTION:Following the deaths of Mihai's parents\, Mihai and Lisbet Gheo
- rghiu leave their life behind in Romania and move with their children to a
-  remote village in Norway\, hoping to rebuild their lives near Lisbet's fa
- mily. There\, they grow close to their neighbors\, the Halbergs\, whose wa
- rmth gives them hope for a fresh start. But the fragile peace begins to un
- ravel when the Gheorghiu family’s young daughter\, Elia\, arrives at sch
- ool covered in bruises.
-DTEND;VALUE=DATE:20261124
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261124
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Fjord (Digital Release)
-UID:Radarr_movie_1733_digital
+SUMMARY:Digger (Digital Release)
+UID:Radarr_movie_1717_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Forged Films
@@ -145,7 +67,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20260715
-DTSTAMP:20261130T011209Z
+DTSTAMP:20261207T011140Z
 DTSTART;VALUE=DATE:20260715
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -161,7 +83,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20261013
-DTSTAMP:20261130T011209Z
+DTSTAMP:20261207T011140Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -177,11 +99,41 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261130T011209Z
+DTSTAMP:20261207T011140Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Hope (Physical Release)
 UID:Radarr_movie_1772_physical
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Eden Rock Media
+DESCRIPTION:The electrifying true story about an unknown actor with an unsh
+ akable belief that he wasn't just meant to write Rocky—he was meant to b
+ e Rocky Balboa. Told "no" at every turn\, Sylvester Stallone bets everythi
+ ng on himself\, holding the line on playing the lead against seemingly imp
+ ossible odds.
+DTEND;VALUE=DATE:20261106
+DTSTAMP:20261207T011140Z
+DTSTART;VALUE=DATE:20261106
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:I Play Rocky (Theatrical Release)
+UID:Radarr_movie_1776_cinemas
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Eden Rock Media
+DESCRIPTION:The electrifying true story about an unknown actor with an unsh
+ akable belief that he wasn't just meant to write Rocky—he was meant to b
+ e Rocky Balboa. Told "no" at every turn\, Sylvester Stallone bets everythi
+ ng on himself\, holding the line on playing the lead against seemingly imp
+ ossible odds.
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261207T011140Z
+DTSTART;VALUE=DATE:20261215
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:I Play Rocky (Digital Release)
+UID:Radarr_movie_1776_digital
 END:VEVENT
 END:VCALENDAR

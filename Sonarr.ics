@@ -4,144 +4,39 @@ PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
 VERSION:2.0
 X-WR-CALNAME:Sonarr TV Schedule
 BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:A brutal raid presses Cora to infiltrate the Los Angeles Polic
- e Department to retrieve a confiscated item that exposes a buried truth.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x01 - Hades
-UID:NzbDrone_episode_10515
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:Battling to cover up their own secrets\, Cora and Olwen partne
- r to hunt a rogue colleague.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x02 - Birther of Worlds
-UID:NzbDrone_episode_26139
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:Cora risks exposure when her past deceit lands her brother in 
- danger. Olwen's missteps force her to retrace her past with a missing Rep
- licant.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x03 - Ho\, Ho\, Folks
-UID:NzbDrone_episode_26140
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:Cora and Olwen track runaways to a Mexico City hideout. As dar
- k ambitions clash with hidden secrets\, both women confront painful pasts
- .
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x04 - Memory\, Hither Come
-UID:NzbDrone_episode_26141
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:Cora investigates her past while Olwen faces new threats\, for
- cing a dangerous reckoning.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x05 - My Lord
-UID:NzbDrone_episode_26142
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:Cora and Olwen forge an uneasy alliance to hunt a lost relic. 
- On Cora's home turf\, old ghosts and new dangers close in. Hunted themsel
- ves\, they must choose: compete or survive together.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x06 - Kill the Killers
-UID:NzbDrone_episode_26143
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:Out of time and out of options\, Olwen turns to Cora. Their un
- easy alliance is tested when the past catches up to their doorstep.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x07 - One More Kiss\, Dear
-UID:NzbDrone_episode_26144
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:Olwen's final hours meet Cora's desperate bid for legacy. When
-  ambitions collide\, no one escapes unchanged.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Blade Runner 2099 - 1x08 - Share the Fantasy
-UID:NzbDrone_episode_26145
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Comedy Central
-DESCRIPTION:When mysterious power outages strike South America\, the towns
- people fear Chinese cyberattacks.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261126
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:South Park - 29x06 - City Endings
-UID:NzbDrone_episode_25838
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:Sky Uno
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261126
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:X Factor (IT) - 20x12 - Live 6
-UID:NzbDrone_episode_26440
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:ABC (US)
-DTSTAMP:20261130T011209Z
+DTSTAMP:20261207T011139Z
 DTSTART;VALUE=DATE:20261203
 SEQUENCE:0
-STATUS:TENTATIVE
-SUMMARY:Scrubs (2026) - 2x09 - My Worthless Peon
-UID:NzbDrone_episode_26579
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Sky Uno
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261203
-SEQUENCE:0
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 SUMMARY:X Factor (IT) - 20x13 - Final
 UID:NzbDrone_episode_26441
 END:VEVENT
 BEGIN:VEVENT
-CATEGORIES:ABC (US)
-DESCRIPTION:Over Christmas\, J.D. and Dr. Cox work together on a tricky ca
- se. Meanwhile\, Elliot manages an ER overflowing with patients and a surp
- rising amount of holiday cheer.
-DTSTAMP:20261130T011209Z
-DTSTART;VALUE=DATE:20261210
+CATEGORIES:HBO Max
+DTSTAMP:20261207T011139Z
+DTSTART;VALUE=DATE:20261204
 SEQUENCE:0
-STATUS:TENTATIVE
-SUMMARY:Scrubs (2026) - 2x10 - My Wonderful Life
-UID:NzbDrone_episode_26580
+STATUS:CONFIRMED
+SUMMARY:Seveso: The Dioxin Disaster - 1x01 - TBA
+UID:NzbDrone_episode_27029
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO Max
+DTSTAMP:20261207T011139Z
+DTSTART;VALUE=DATE:20261204
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Seveso: The Dioxin Disaster - 1x02 - TBA
+UID:NzbDrone_episode_27030
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO Max
+DTSTAMP:20261207T011139Z
+DTSTART;VALUE=DATE:20261204
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Seveso: The Dioxin Disaster - 1x03 - TBA
+UID:NzbDrone_episode_27031
 END:VEVENT
 END:VCALENDAR
