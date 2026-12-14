@@ -14,7 +14,7 @@ DESCRIPTION:Nearly two decades after he seized control of the Imperium\, Pa
  in\, Paul must confront the true cost of power and the fate of those he lo
  ves the most.
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 CATEGORIES:Working Title
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20261224
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -33,12 +33,54 @@ SUMMARY:Werwulf (Theatrical Release)
 UID:Radarr_movie_1609_cinemas
 END:VEVENT
 BEGIN:VEVENT
+CATEGORIES:Working Title
+DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
+ orld hanging in the balance\, General Dwight D. Eisenhower and Captain Jam
+ es Stagg face an impossible choice—launch the largest and most dangerous
+  seaborne invasion in history or risk losing the war altogether.
+DTEND;VALUE=DATE:20260528
+DTSTAMP:20261214T011006Z
+DTSTART;VALUE=DATE:20260528
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Pressure (Theatrical Release)
+UID:Radarr_movie_1708_cinemas
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Working Title
+DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
+ orld hanging in the balance\, General Dwight D. Eisenhower and Captain Jam
+ es Stagg face an impossible choice—launch the largest and most dangerous
+  seaborne invasion in history or risk losing the war altogether.
+DTEND;VALUE=DATE:20260616
+DTSTAMP:20261214T011006Z
+DTSTART;VALUE=DATE:20260616
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Pressure (Digital Release)
+UID:Radarr_movie_1708_digital
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Working Title
+DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
+ orld hanging in the balance\, General Dwight D. Eisenhower and Captain Jam
+ es Stagg face an impossible choice—launch the largest and most dangerous
+  seaborne invasion in history or risk losing the war altogether.
+DTEND;VALUE=DATE:20270109
+DTSTAMP:20261214T011006Z
+DTSTART;VALUE=DATE:20270109
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Pressure (Physical Release)
+UID:Radarr_movie_1708_physical
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:Warner Bros. Pictures
 DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20260930
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20260930
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -51,7 +93,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -67,7 +109,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20260715
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20260715
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -83,7 +125,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20261013
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -99,7 +141,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -114,7 +156,7 @@ DESCRIPTION:The electrifying true story about an unknown actor with an unsh
  ng on himself\, holding the line on playing the lead against seemingly imp
  ossible odds.
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20261106
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -129,7 +171,7 @@ DESCRIPTION:The electrifying true story about an unknown actor with an unsh
  ng on himself\, holding the line on playing the lead against seemingly imp
  ossible odds.
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261207T011140Z
+DTSTAMP:20261214T011006Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:CONFIRMED
